@@ -1,3 +1,4 @@
 zensical
 pandas
 tabulate
+mkdocs-git-revision-date-localized-plugin
