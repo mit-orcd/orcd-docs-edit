@@ -373,7 +373,7 @@ echo "Number of Tasks: " $SLURM_ARRAY_TASK_COUNT
 # Specify Input Directory
 INPUT_DIR=inputs/*
 FILES=(${INPUT_DIR})
-NUM_FILES=${#FILES[@]}
+NUM_FILES={% raw %}${#FILES[@]}{% endraw %}
 
 # Distribute files
 MY_FILE_NUMS=( $(seq $SLURM_ARRAY_TASK_ID $SLURM_ARRAY_TASK_COUNT "$(($NUM_FILES-1))") )
@@ -390,7 +390,7 @@ done
 ```
 
 !!! example "Use this Script"
-    To use this script specify specify the files that you are using for inputs (be sure to include a wildcard *) in line 12 and adjust line 25 to run your application.
+    To use this script specify specify the files that you are using for inputs (be sure to include a wildcard `*`) in line 12 and adjust line 25 to run your application.
 
 In this example a list of files are passed into the `my_cmd` application. Line 12 specifies which files are the input files. The expansion that happens in line 13 to get the names of the files will only work if you include a wildcard in line 12. To test if you have it right run `ls $INPUT_DIR`. You should see all the files you expect to pass into your script.
 
