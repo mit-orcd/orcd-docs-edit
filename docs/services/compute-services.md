@@ -28,7 +28,7 @@ To request an upgraded account, email <orcd-help@mit.edu> with the following inf
 ```text
 Username(s): the Kerberos username(s) of the account(s) to upgrade
 Level: Standard or Advanced
-Cost object: the cost object to be charged
+MIT Cost object: the cost object to be charged
 PI Kerberos: the Kerberos username of the PI
 Financial admin Kerberos: the Kerberos username of the financial admin in your dept.
 ```
