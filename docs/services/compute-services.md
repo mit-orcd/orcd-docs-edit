@@ -25,11 +25,13 @@ The charge for each can be found on the main ORCD site [Storage and Compute Serv
 
 To request an upgraded account, email <orcd-help@mit.edu> with the following information:
 
-- **Username(s):** the Kerberos username(s) of the account(s) to upgrade
-- **Level:** Standard or Advanced
-- **Cost object:** the cost object to be charged
-- **PI Kerberos:** the Kerberos username of the PI
-- **Financial admin Kerberos:** the Kerberos username of the financial administrator
+```text
+Username(s): the Kerberos username(s) of the account(s) to upgrade
+Level: Standard or Advanced
+Cost object: the cost object to be charged
+PI Kerberos: the Kerberos username of the PI
+Financial admin Kerberos: the Kerberos username of the financial administrator
+```
 
 For any other questions about account levels, please reach out to us at <orcd-help@mit.edu>.
 
