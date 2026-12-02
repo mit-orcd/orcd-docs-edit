@@ -30,7 +30,7 @@ Username(s): the Kerberos username(s) of the account(s) to upgrade
 Level: Standard or Advanced
 Cost object: the cost object to be charged
 PI Kerberos: the Kerberos username of the PI
-Financial admin Kerberos: the Kerberos username of the financial administrator
+Financial admin Kerberos: the Kerberos username of the financial admin in your dept.
 ```
 
 For any other questions about account levels, please reach out to us at <orcd-help@mit.edu>.
