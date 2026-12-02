@@ -7,14 +7,13 @@ Researchers can upgrade their [base-level](../running-jobs/overview.md#partition
 - Longer job times
 - Access to advance rentals
 
-The current resources limits that come with a Standard and Advanced account levels are:
+The current resource limits for Standard and Advanced accounts on the
+`mit_normal` and `mit_normal_gpu` [partitions](../running-jobs/overview.md#partitions) are:
 
-| Type | CPU Cores | GPUs  | Memory | Time Limit (CPU) | Time Limit (GPU) |  Priority |
-| ----------- | ----------- |----------- |----------- |----------- |----------- |----------- |
-| Standard | 256 | 2 | 1024 GB | 2 days | 1 day | Medium |
-| Advanced | 512 | 4 | 2048 GB | 4 days | 2 days | Higher |
-
-These allocations apply to the `mit_normal` and `mit_normal_gpu` [partitions](../running-jobs/overview.md#partitions). The "CPU Cores" and "Time Limit (CPU)" columns apply to the `mit_normal` partition, and the "GPUs" and "Time Limit (GPU)" columns apply to the `mit_normal_gpu` partition.
+| Account level | `mit_normal` CPU cores | `mit_normal` time limit | `mit_normal_gpu` GPUs | `mit_normal_gpu` time limit | Memory | Priority |
+|---------------|-----------------------:|------------------------:|----------------------:|----------------------------:|-------:|----------|
+| Standard      | 256                    | 2 days                  | 2                     | 1 day                       | 1024 GB | Medium  |
+| Advanced      | 512                    | 4 days                  | 4                     | 2 days                      | 2048 GB | Higher  |
 
 !!! question "What does Medium and Higher Priority Mean?"
     With each account level you get an additional boost in Priority. Priority is a quantity that the scheduler uses to decide the order in which jobs run. It has a number of components, one of these is boosted with the Standard and Advanced account jobs. If three identical jobs were submitted at the base, Standard, and Advanced account levels, as resources become available the Advanced job would run first, Standard second, and base job third.
