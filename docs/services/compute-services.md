@@ -23,7 +23,15 @@ Once your account has been upgraded you will be provided a QOS and account strin
 
 The charge for each can be found on the main ORCD site [Storage and Compute Services](https://orcd.mit.edu/resources/storage-and-compute-services) page.
 
-For any questions or to upgrade your account please reach out to us at <orcd-help@mit.edu>.
+To request an upgraded account, email <orcd-help@mit.edu> with the following information:
+
+- **Username(s):** the Kerberos username(s) of the account(s) to upgrade
+- **Level:** Standard or Advanced
+- **Cost object:** the cost object to be charged
+- **PI Kerberos:** the Kerberos username of the PI
+- **Financial admin Kerberos:** the Kerberos username of the financial administrator
+
+For any other questions about account levels, please reach out to us at <orcd-help@mit.edu>.
 
 ## Advance Rental Reservations
 
