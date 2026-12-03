@@ -23,7 +23,7 @@ Once your account has been upgraded you will be provided a QOS and account strin
 
 The price for each can be found on the main ORCD site [Storage and Compute Services](https://orcd.mit.edu/resources/storage-and-compute-services) page.
 
-To request an upgraded account, email <orcd-help@mit.edu> with the following information:
+To request an upgraded account, email [orcd-help@mit.edu](mailto:orcd-help@mit.edu?subject=Upgrade%20Account%20Request&body=I%20would%20like%20to%20upgrade%20my%20Engaging%20account.%0A%0AUsername(s)%3A%20%0ALevel%3A%0AMIT%20cost%20object%3A%0API%20Kerberos%3A%20%0AFinancial%20admin%2C%20Kerberos%3A) with the following information:
 
 ```text
 Username(s): the Kerberos username(s) of the account(s) to upgrade
