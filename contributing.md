@@ -15,7 +15,7 @@ git pull
 ```
 4. Create a branch for your changes. Use your initials in the branch name, for example: `git checkout -b lm/my_updates`
     1. Push this branch to the remote repository (you only need to do this once for each branch): `git push --set-upstream origin lm/my_updates`
-5. Make the changes you want to make. To preview locally you can run `mkdocs serve` at the command line in the top level of the repository. See [below](#building-locally) for more info. Commit as needed and then push the branch to the repo in github:
+5. Make the changes you want to make. To preview locally you can run `zensical serve` at the command line in the top level of the repository. See [below](#building-locally) for more info. Commit as needed and then push the branch to the repo in github:
 ```bash
 git add editedFile.md
 git commit -m "short description of update"
@@ -56,13 +56,13 @@ the preview location URL is shown next to the text `URL for preview` in the Gith
 
 ## Building Locally
 
-To set up: go into the orcd-docs-edit directory in your computer and install dependencies with `pip install -r requirements.txt`. You may need to add the bin directory for your python packages to your path, depending on how you have Python set up on your computer. You can also create a virtual environment for mkdocs:
+To set up: go into the orcd-docs-edit directory in your computer and install dependencies with `pip install -r requirements.txt`. You may need to add the bin directory for your python packages to your path, depending on how you have Python set up on your computer. You can also create a virtual environment for Zensical:
 
 ```bash
-python3 -m venv ../mkdocs_env
-source ../mkdocs_env/bin/activate
+python3 -m venv ../zensical_env
+source ../zensical_env/bin/activate
 pip install -r requirements.txt
 ```
 
-Run `mkdocs serve` to get the pages to run locally. The command will print out where to view the web page, likely something like http://127.0.0.1:8000/. Paste this URL in your browser to view. The pages will auto-update anytime you make a change and save the file.
+Run `zensical serve` to get the pages to run locally. The command will print out where to view the web page, likely something like http://localhost:8000. Paste this URL in your browser to view. The pages will auto-update anytime you make a change and save the file.
 
