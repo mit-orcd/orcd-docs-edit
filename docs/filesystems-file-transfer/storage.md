@@ -407,7 +407,7 @@ pip install webdataset
 ```
 
 ??? note "Installing PyTorch on GPUs"
-    On a node without a GPU, this installs a CPU build of PyTorch, which is sufficient for this example. To install PyTorch for GPUs, see [Deep Learning with PyTorch on GPUs](torch-gpu.md#installing-pytorch).
+    On a node without a GPU, this installs a CPU build of PyTorch, which is sufficient for this example. To install PyTorch for GPUs, see [Deep Learning with PyTorch on GPUs](../recipes/torch-gpu.md#installing-pytorch).
 
 In this example, a sample is a small NumPy array of 100 values with a class label. The following code writes 4000 samples into 4 shards in parallel. It runs as a job array with 4 tasks, and each task writes one shard of 1000 samples. Only one process can write a tar file, so each task writes its own shard, as in the [Parallel I/O with Job Array](#parallel-io-with-job-array) example. Save the code as `write_wds.py`:
 
