@@ -1,4 +1,4 @@
-mkdocs-material
+zensical
+pandas
+tabulate
 mkdocs-git-revision-date-localized-plugin
-mkdocs-open-in-new-tab
-mkdocs-table-reader-plugin
