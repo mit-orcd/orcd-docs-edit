@@ -27,4 +27,4 @@ In this email, please provide, where applicable:
 
 ## Office Hours
 
-We host HPC Help and Office Hours several times each week. HPC Help and Office Hours are times when you can drop in and ask us questions. It is a great time to discuss or troubleshoot something that is difficult over email. The most up to date schedule for Office Hours is listed on the main ORCD site [Office Hours](https://orcd.mit.edu/news-and-events/office-hours) page.
+We host Office Hours several times each week. Office Hours are times when you can drop in and ask us questions. It is a great time to discuss or troubleshoot something that is difficult over email. The most up to date schedule for Office Hours is listed on the main ORCD site [Office Hours](https://orcd.mit.edu/news-and-events/office-hours) page.
